@@ -4,7 +4,7 @@ Aplicação web responsiva desenvolvida com React para explorar Pokémon por mei
 
 ## Acesso ao projeto
 
-- **Aplicação publicada:** https://mini-projeto-react-rho.vercel.app
+- **Aplicação publicada:** https://projeto-final-react-beta-self.vercel.app
 
 ## Capturas de tela
 
